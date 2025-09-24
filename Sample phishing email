@@ -1,0 +1,47 @@
+From: microsoft.secure-notice@micros0ft-support.com
+
+To: you@example.com
+
+Subject: Urgent: Your Microsoft Account Has Been Locked
+
+Dear Customer,
+
+We have detected suspicious sign-in activity on your Microsoft account from an unrecognized device. To keep your account safe, we have temporary disabled it until verification is completed.
+
+Please complete account verification form within the next 24 hours to avoid permanent restriction.
+
+🔒 Action Required:
+
+Click below to restore access to your account:
+
+👉 https://account.microsoft.com.recovery-check.net
+
+(Make sure to complete this step ASAP)
+
+Alternatively, you may download and fill out the attached verification form:
+
+📎 Attachment: Account_Security_Check.pdf
+
+Please provide the following:
+
+Full name
+Username and password
+Recovery email
+Date of birth
+Security question and answer
+
+Failure to verify your informations in time will result in permanent account closure.
+
+Thank you for your cooperation.
+Microsoft Security Center
+microsoft.secure-notice@micros0ft-support.com
+www.microsoft.com/security
+
+| Indicator                  | Issue                                            |
+| -------------------------- | ------------------------------------------------ |
+| **Subtle grammar errors**  | "temporary disabled", "verify your informations" |
+| **Suspicious sender**      | `micros0ft-support.com` (zero instead of “o”)    |
+| **Mismatched URL**         | Display text ≠ real destination                  |
+| **Attachment**             | `.pdf` could prompt for input or link to malware |
+| **Urgency**                | Pressures user with 24-hour deadline             |
+| **Sensitive info request** | Microsoft **never asks for passwords** via email |
